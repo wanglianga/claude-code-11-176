@@ -1,0 +1,10 @@
+node_modules
+dist
+.venv
+test-results
+.git
+*.log
+# 瓦片在镜像构建内由 generate_drawings.py 重新生成，无需进入构建上下文
+public/tiles
+*.tsbuildinfo
+vite.config.ts.timestamp-*

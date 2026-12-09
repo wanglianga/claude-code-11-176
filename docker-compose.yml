@@ -1,0 +1,15 @@
+services:
+  pump-atlas:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pump-station-atlas:1.0.0
+    container_name: pump-station-atlas
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/127.0.0.1/80 && printf \"GET /tiles/manifest.json HTTP/1.1\\r\\nHost: localhost\\r\\nConnection: close\\r\\n\\r\\n\" >&3 && grep -q \"200 OK\" <&3'"]
+      interval: 15s
+      timeout: 3s
+      retries: 5

@@ -1,0 +1,685 @@
+{
+  "width": 16384,
+  "height": 12288,
+  "tileSize": 512,
+  "levels": 8,
+  "pipeFormat": "webp",
+  "sharedValveNames": [
+    "V-2048"
+  ],
+  "closePair": {
+    "drawingId": "drawing-a",
+    "valves": [
+      "V-1101",
+      "V-1102"
+    ],
+    "distancePx": 220
+  },
+  "drill": [
+    {
+      "key": "P1",
+      "drawingId": "drawing-a",
+      "valveId": "V-1101"
+    },
+    {
+      "key": "P2",
+      "drawingId": "drawing-a",
+      "valveId": "V-1102"
+    },
+    {
+      "key": "P3",
+      "drawingId": "drawing-a",
+      "valveId": "V-1103"
+    },
+    {
+      "key": "P4",
+      "drawingId": "drawing-b",
+      "valveId": "V-2048"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "drawing-a",
+      "title": "一号泵站管网总图（A 区）",
+      "seed": 17601,
+      "width": 16384,
+      "height": 12288,
+      "layers": [
+        {
+          "id": "base",
+          "name": "底图",
+          "format": "jpg",
+          "levels": [
+            {
+              "level": 0,
+              "width": 16384,
+              "height": 12288,
+              "scale": 1.0,
+              "cols": 32,
+              "rows": 24
+            },
+            {
+              "level": 1,
+              "width": 8192,
+              "height": 6144,
+              "scale": 2.0,
+              "cols": 16,
+              "rows": 12
+            },
+            {
+              "level": 2,
+              "width": 4096,
+              "height": 3072,
+              "scale": 4.0,
+              "cols": 8,
+              "rows": 6
+            },
+            {
+              "level": 3,
+              "width": 2048,
+              "height": 1536,
+              "scale": 8.0,
+              "cols": 4,
+              "rows": 3
+            },
+            {
+              "level": 4,
+              "width": 1024,
+              "height": 768,
+              "scale": 16.0,
+              "cols": 2,
+              "rows": 2
+            },
+            {
+              "level": 5,
+              "width": 512,
+              "height": 384,
+              "scale": 32.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 6,
+              "width": 256,
+              "height": 192,
+              "scale": 64.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 7,
+              "width": 128,
+              "height": 96,
+              "scale": 128.0,
+              "cols": 1,
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "id": "pipes",
+          "name": "管线层",
+          "format": "webp",
+          "levels": [
+            {
+              "level": 0,
+              "width": 16384,
+              "height": 12288,
+              "scale": 1.0,
+              "cols": 32,
+              "rows": 24
+            },
+            {
+              "level": 1,
+              "width": 8192,
+              "height": 6144,
+              "scale": 2.0,
+              "cols": 16,
+              "rows": 12
+            },
+            {
+              "level": 2,
+              "width": 4096,
+              "height": 3072,
+              "scale": 4.0,
+              "cols": 8,
+              "rows": 6
+            },
+            {
+              "level": 3,
+              "width": 2048,
+              "height": 1536,
+              "scale": 8.0,
+              "cols": 4,
+              "rows": 3
+            },
+            {
+              "level": 4,
+              "width": 1024,
+              "height": 768,
+              "scale": 16.0,
+              "cols": 2,
+              "rows": 2
+            },
+            {
+              "level": 5,
+              "width": 512,
+              "height": 384,
+              "scale": 32.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 6,
+              "width": 256,
+              "height": 192,
+              "scale": 64.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 7,
+              "width": 128,
+              "height": 96,
+              "scale": 128.0,
+              "cols": 1,
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "valves": [
+        {
+          "id": "V-1101",
+          "name": "V-1101",
+          "x": 3200,
+          "y": 3000,
+          "labelDx": -150,
+          "labelDy": 92
+        },
+        {
+          "id": "V-1102",
+          "name": "V-1102",
+          "x": 3420,
+          "y": 3000,
+          "labelDx": 56,
+          "labelDy": -96
+        },
+        {
+          "id": "V-1103",
+          "name": "V-1103",
+          "x": 3310,
+          "y": 3720,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-2048",
+          "name": "V-2048",
+          "x": 9800,
+          "y": 7600,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-1004",
+          "name": "V-1004",
+          "x": 1200,
+          "y": 9000,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-1005",
+          "name": "V-1005",
+          "x": 5200,
+          "y": 10800,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-1006",
+          "name": "V-1006",
+          "x": 8800,
+          "y": 2200,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-1007",
+          "name": "V-1007",
+          "x": 12400,
+          "y": 4200,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-1008",
+          "name": "V-1008",
+          "x": 14600,
+          "y": 8800,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-1009",
+          "name": "V-1009",
+          "x": 7600,
+          "y": 10400,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-1010",
+          "name": "V-1010",
+          "x": 2400,
+          "y": 6400,
+          "labelDx": 60,
+          "labelDy": -84
+        }
+      ]
+    },
+    {
+      "id": "drawing-b",
+      "title": "二号泵站管网总图（B 区）",
+      "seed": 17602,
+      "width": 16384,
+      "height": 12288,
+      "layers": [
+        {
+          "id": "base",
+          "name": "底图",
+          "format": "jpg",
+          "levels": [
+            {
+              "level": 0,
+              "width": 16384,
+              "height": 12288,
+              "scale": 1.0,
+              "cols": 32,
+              "rows": 24
+            },
+            {
+              "level": 1,
+              "width": 8192,
+              "height": 6144,
+              "scale": 2.0,
+              "cols": 16,
+              "rows": 12
+            },
+            {
+              "level": 2,
+              "width": 4096,
+              "height": 3072,
+              "scale": 4.0,
+              "cols": 8,
+              "rows": 6
+            },
+            {
+              "level": 3,
+              "width": 2048,
+              "height": 1536,
+              "scale": 8.0,
+              "cols": 4,
+              "rows": 3
+            },
+            {
+              "level": 4,
+              "width": 1024,
+              "height": 768,
+              "scale": 16.0,
+              "cols": 2,
+              "rows": 2
+            },
+            {
+              "level": 5,
+              "width": 512,
+              "height": 384,
+              "scale": 32.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 6,
+              "width": 256,
+              "height": 192,
+              "scale": 64.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 7,
+              "width": 128,
+              "height": 96,
+              "scale": 128.0,
+              "cols": 1,
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "id": "pipes",
+          "name": "管线层",
+          "format": "webp",
+          "levels": [
+            {
+              "level": 0,
+              "width": 16384,
+              "height": 12288,
+              "scale": 1.0,
+              "cols": 32,
+              "rows": 24
+            },
+            {
+              "level": 1,
+              "width": 8192,
+              "height": 6144,
+              "scale": 2.0,
+              "cols": 16,
+              "rows": 12
+            },
+            {
+              "level": 2,
+              "width": 4096,
+              "height": 3072,
+              "scale": 4.0,
+              "cols": 8,
+              "rows": 6
+            },
+            {
+              "level": 3,
+              "width": 2048,
+              "height": 1536,
+              "scale": 8.0,
+              "cols": 4,
+              "rows": 3
+            },
+            {
+              "level": 4,
+              "width": 1024,
+              "height": 768,
+              "scale": 16.0,
+              "cols": 2,
+              "rows": 2
+            },
+            {
+              "level": 5,
+              "width": 512,
+              "height": 384,
+              "scale": 32.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 6,
+              "width": 256,
+              "height": 192,
+              "scale": 64.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 7,
+              "width": 128,
+              "height": 96,
+              "scale": 128.0,
+              "cols": 1,
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "valves": [
+        {
+          "id": "V-2048",
+          "name": "V-2048",
+          "x": 15550,
+          "y": 11450,
+          "labelDx": -260,
+          "labelDy": -96
+        },
+        {
+          "id": "V-2105",
+          "name": "V-2105",
+          "x": 2600,
+          "y": 2400,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-2106",
+          "name": "V-2106",
+          "x": 7000,
+          "y": 5200,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-2107",
+          "name": "V-2107",
+          "x": 11800,
+          "y": 9800,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-2108",
+          "name": "V-2108",
+          "x": 4200,
+          "y": 9800,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-2109",
+          "name": "V-2109",
+          "x": 12600,
+          "y": 2600,
+          "labelDx": 60,
+          "labelDy": -84
+        }
+      ]
+    },
+    {
+      "id": "drawing-c",
+      "title": "三号泵站管网总图（C 区）",
+      "seed": 17603,
+      "width": 16384,
+      "height": 12288,
+      "layers": [
+        {
+          "id": "base",
+          "name": "底图",
+          "format": "jpg",
+          "levels": [
+            {
+              "level": 0,
+              "width": 16384,
+              "height": 12288,
+              "scale": 1.0,
+              "cols": 32,
+              "rows": 24
+            },
+            {
+              "level": 1,
+              "width": 8192,
+              "height": 6144,
+              "scale": 2.0,
+              "cols": 16,
+              "rows": 12
+            },
+            {
+              "level": 2,
+              "width": 4096,
+              "height": 3072,
+              "scale": 4.0,
+              "cols": 8,
+              "rows": 6
+            },
+            {
+              "level": 3,
+              "width": 2048,
+              "height": 1536,
+              "scale": 8.0,
+              "cols": 4,
+              "rows": 3
+            },
+            {
+              "level": 4,
+              "width": 1024,
+              "height": 768,
+              "scale": 16.0,
+              "cols": 2,
+              "rows": 2
+            },
+            {
+              "level": 5,
+              "width": 512,
+              "height": 384,
+              "scale": 32.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 6,
+              "width": 256,
+              "height": 192,
+              "scale": 64.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 7,
+              "width": 128,
+              "height": 96,
+              "scale": 128.0,
+              "cols": 1,
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "id": "pipes",
+          "name": "管线层",
+          "format": "webp",
+          "levels": [
+            {
+              "level": 0,
+              "width": 16384,
+              "height": 12288,
+              "scale": 1.0,
+              "cols": 32,
+              "rows": 24
+            },
+            {
+              "level": 1,
+              "width": 8192,
+              "height": 6144,
+              "scale": 2.0,
+              "cols": 16,
+              "rows": 12
+            },
+            {
+              "level": 2,
+              "width": 4096,
+              "height": 3072,
+              "scale": 4.0,
+              "cols": 8,
+              "rows": 6
+            },
+            {
+              "level": 3,
+              "width": 2048,
+              "height": 1536,
+              "scale": 8.0,
+              "cols": 4,
+              "rows": 3
+            },
+            {
+              "level": 4,
+              "width": 1024,
+              "height": 768,
+              "scale": 16.0,
+              "cols": 2,
+              "rows": 2
+            },
+            {
+              "level": 5,
+              "width": 512,
+              "height": 384,
+              "scale": 32.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 6,
+              "width": 256,
+              "height": 192,
+              "scale": 64.0,
+              "cols": 1,
+              "rows": 1
+            },
+            {
+              "level": 7,
+              "width": 128,
+              "height": 96,
+              "scale": 128.0,
+              "cols": 1,
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "valves": [
+        {
+          "id": "V-3101",
+          "name": "V-3101",
+          "x": 3000,
+          "y": 4000,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-3102",
+          "name": "V-3102",
+          "x": 8200,
+          "y": 3000,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-3103",
+          "name": "V-3103",
+          "x": 12800,
+          "y": 6400,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-3104",
+          "name": "V-3104",
+          "x": 6400,
+          "y": 10200,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-3105",
+          "name": "V-3105",
+          "x": 14000,
+          "y": 10800,
+          "labelDx": 60,
+          "labelDy": -84
+        },
+        {
+          "id": "V-3106",
+          "name": "V-3106",
+          "x": 1800,
+          "y": 8800,
+          "labelDx": 60,
+          "labelDy": -84
+        }
+      ]
+    }
+  ]
+}
